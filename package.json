@@ -1,0 +1,15 @@
+{
+  "name": "luxury-commerce-platform",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "npm --prefix apps/storefront run dev",
+    "build": "npm --prefix apps/storefront run build",
+    "preview": "npm --prefix apps/storefront run preview",
+    "brand:generate": "node apps/brand-generator/generate.mjs",
+    "seo:audit": "node scripts/seo-audit.mjs",
+    "validate": "node scripts/validate-repo.mjs"
+  }
+}

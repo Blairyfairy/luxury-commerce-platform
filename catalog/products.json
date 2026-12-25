@@ -1,0 +1,5 @@
+[
+  {"id":"bag-001","slug":"sculpted-carryall","name":"Sculpted Carryall","price":890,"currency":"USD","active":true},
+  {"id":"jwl-001","slug":"signature-cuff","name":"Signature Cuff","price":420,"currency":"USD","active":true},
+  {"id":"bag-002","slug":"evening-case","name":"Evening Case","price":760,"currency":"USD","active":true}
+]

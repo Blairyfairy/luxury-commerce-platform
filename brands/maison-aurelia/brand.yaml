@@ -1,0 +1,16 @@
+name: Maison Aurelia
+slug: maison-aurelia
+domain: maison-aurelia.example
+positioning: Modern heirlooms, quietly distinctive
+theme:
+  primary: "#181512"
+  accent: "#9B7B4F"
+  surface: "#F7F3EC"
+  text: "#211E1A"
+seo:
+  home_title: Curated Luxury Objects and Accessories
+  home_description: Discover a considered collection selected for enduring design, material quality, and thoughtful craft.
+ai:
+  provider: disabled
+  require_human_approval: true
+  max_similarity_to_other_brand: 0.78

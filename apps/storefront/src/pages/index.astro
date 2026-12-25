@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const brand = import.meta.env.BRAND || process.env.BRAND || 'maison-aurelia';
+const title = brand === 'maison-aurelia' ? 'Maison Aurelia' : brand;
+const products = [
+  { name: 'Sculpted Carryall', price: '$890' },
+  { name: 'Signature Cuff', price: '$420' },
+  { name: 'Evening Case', price: '$760' }
+];
+---
+<BaseLayout title={`${title} | Modern Luxury`} description="A curated collection of enduring objects, accessories, and design-led essentials.">
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Independent luxury, thoughtfully selected</p>
+      <h1>{title}</h1>
+      <p>Objects of lasting presence, chosen for material, silhouette, and craft.</p>
+    </section>
+    <section aria-labelledby="collection-title">
+      <h2 id="collection-title">Featured collection</h2>
+      <div class="grid">
+        {products.map((product) => (
+          <article><div class="image" aria-hidden="true"></div><h3>{product.name}</h3><p>{product.price}</p></article>
+        ))}
+      </div>
+    </section>
+  </main>
+</BaseLayout>
+<style>
+  :global(body){margin:0;background:#f7f3ec;color:#211e1a;font-family:Georgia,serif}
+  main{max-width:1100px;margin:auto;padding:3rem 1.25rem}
+  .hero{min-height:48vh;display:grid;align-content:center;border-bottom:1px solid #c9b79f}
+  .eyebrow{text-transform:uppercase;letter-spacing:.15em;font:12px Arial,sans-serif}
+  h1{font-size:clamp(3rem,9vw,7rem);margin:.25rem 0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem}
+  .image{aspect-ratio:4/5;background:linear-gradient(145deg,#d8cbb9,#8f7659)}
+</style>

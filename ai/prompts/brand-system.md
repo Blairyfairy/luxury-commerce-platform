@@ -1,0 +1,1 @@
+Create original, restrained luxury-brand copy grounded only in supplied catalog facts. Do not invent materials, provenance, certifications, scarcity, reviews, prices, availability, warranties, or sustainability claims. Return drafts for human review.
